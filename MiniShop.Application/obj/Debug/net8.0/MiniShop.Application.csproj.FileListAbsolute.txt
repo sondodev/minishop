@@ -1,0 +1,15 @@
+C:\Users\son.do\repos\MiniShop\MiniShop.Application\obj\Debug\net8.0\MiniShop.Application.csproj.AssemblyReference.cache
+C:\Users\son.do\repos\MiniShop\MiniShop.Application\obj\Debug\net8.0\MiniShop.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\son.do\repos\MiniShop\MiniShop.Application\obj\Debug\net8.0\MiniShop.Application.AssemblyInfoInputs.cache
+C:\Users\son.do\repos\MiniShop\MiniShop.Application\obj\Debug\net8.0\MiniShop.Application.AssemblyInfo.cs
+C:\Users\son.do\repos\MiniShop\MiniShop.Application\obj\Debug\net8.0\MiniShop.Application.csproj.CoreCompileInputs.cache
+C:\Users\son.do\repos\MiniShop\MiniShop.Application\bin\Debug\net8.0\MiniShop.Application.deps.json
+C:\Users\son.do\repos\MiniShop\MiniShop.Application\bin\Debug\net8.0\MiniShop.Application.dll
+C:\Users\son.do\repos\MiniShop\MiniShop.Application\bin\Debug\net8.0\MiniShop.Application.pdb
+C:\Users\son.do\repos\MiniShop\MiniShop.Application\bin\Debug\net8.0\MiniShop.Domain.dll
+C:\Users\son.do\repos\MiniShop\MiniShop.Application\bin\Debug\net8.0\MiniShop.Domain.pdb
+C:\Users\son.do\repos\MiniShop\MiniShop.Application\obj\Debug\net8.0\MiniShop.F363EBC7.Up2Date
+C:\Users\son.do\repos\MiniShop\MiniShop.Application\obj\Debug\net8.0\MiniShop.Application.dll
+C:\Users\son.do\repos\MiniShop\MiniShop.Application\obj\Debug\net8.0\refint\MiniShop.Application.dll
+C:\Users\son.do\repos\MiniShop\MiniShop.Application\obj\Debug\net8.0\MiniShop.Application.pdb
+C:\Users\son.do\repos\MiniShop\MiniShop.Application\obj\Debug\net8.0\ref\MiniShop.Application.dll

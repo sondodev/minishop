@@ -1,0 +1,17 @@
+C:\Users\son.do\repos\MiniShop\MiniShop.Infrastructure\obj\Debug\net8.0\MiniShop.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\son.do\repos\MiniShop\MiniShop.Infrastructure\obj\Debug\net8.0\MiniShop.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\son.do\repos\MiniShop\MiniShop.Infrastructure\obj\Debug\net8.0\MiniShop.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\son.do\repos\MiniShop\MiniShop.Infrastructure\obj\Debug\net8.0\MiniShop.Infrastructure.AssemblyInfo.cs
+C:\Users\son.do\repos\MiniShop\MiniShop.Infrastructure\obj\Debug\net8.0\MiniShop.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\son.do\repos\MiniShop\MiniShop.Infrastructure\bin\Debug\net8.0\MiniShop.Infrastructure.deps.json
+C:\Users\son.do\repos\MiniShop\MiniShop.Infrastructure\bin\Debug\net8.0\MiniShop.Infrastructure.dll
+C:\Users\son.do\repos\MiniShop\MiniShop.Infrastructure\bin\Debug\net8.0\MiniShop.Infrastructure.pdb
+C:\Users\son.do\repos\MiniShop\MiniShop.Infrastructure\bin\Debug\net8.0\MiniShop.Application.dll
+C:\Users\son.do\repos\MiniShop\MiniShop.Infrastructure\bin\Debug\net8.0\MiniShop.Domain.dll
+C:\Users\son.do\repos\MiniShop\MiniShop.Infrastructure\bin\Debug\net8.0\MiniShop.Application.pdb
+C:\Users\son.do\repos\MiniShop\MiniShop.Infrastructure\bin\Debug\net8.0\MiniShop.Domain.pdb
+C:\Users\son.do\repos\MiniShop\MiniShop.Infrastructure\obj\Debug\net8.0\MiniShop.0B452089.Up2Date
+C:\Users\son.do\repos\MiniShop\MiniShop.Infrastructure\obj\Debug\net8.0\MiniShop.Infrastructure.dll
+C:\Users\son.do\repos\MiniShop\MiniShop.Infrastructure\obj\Debug\net8.0\refint\MiniShop.Infrastructure.dll
+C:\Users\son.do\repos\MiniShop\MiniShop.Infrastructure\obj\Debug\net8.0\MiniShop.Infrastructure.pdb
+C:\Users\son.do\repos\MiniShop\MiniShop.Infrastructure\obj\Debug\net8.0\ref\MiniShop.Infrastructure.dll
